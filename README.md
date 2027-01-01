@@ -25,7 +25,7 @@ I'm a software developer focused on **AI evaluation and training-data quality**.
 - 📍 Based in Gurugram, India
 
 <!-- AUTO:DATE:START -->
-_Profile last updated: 31 Dec 2026_
+_Profile last updated: 01 Jan 2027_
 <!-- AUTO:DATE:END -->
 
 ---
